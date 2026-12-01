@@ -41,4 +41,5 @@
 
 ## Individual Reports
 
-- Temporary placeholder for both links to our reports.
+- Corbin - [Individual Reflection](https://gist.github.com/CorbinEhlendt/9b72a8e673f5e96f6a657946f6e8571c)
+- Carson - 
